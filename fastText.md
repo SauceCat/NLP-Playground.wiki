@@ -1,4 +1,4 @@
-## fastText
+
 Same as word2vec, but enrich the vocabulary with word ngrams.  
 For the fastText method provided by Gensim, hyperparameters for training the model follow the same pattern as Word2Vec, but with three additional parameters: 
 - min_n: min length of char ngrams (Default 3)
