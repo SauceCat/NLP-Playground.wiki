@@ -1,5 +1,4 @@
 
-## Represent words as vectors
 ### one-hot vector  
 Represent every word as an (V, 1) vector, with all 0s and one 1 at the index of that word
 in the sorted english language and V is the size of the vocabulary.  
