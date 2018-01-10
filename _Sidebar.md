@@ -1,5 +1,5 @@
 - word embedding
   - [onehot and SVD](https://github.com/SauceCat/NLP-Playground/wiki/onehot-encoding-and-SVD)
-  - word2vec
+  - [word2vec](https://github.com/SauceCat/NLP-Playground/wiki/word2vec)
   - fastText
   - GloVe
