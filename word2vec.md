@@ -1,6 +1,4 @@
 
-## Represent words as vectors
-
 ## Iteration Based Methods - word2vec
 Iteration-based methods capture cooccurrence of words one at a time instead of capturing all cooccurence 
 counts directly like in SVD method. Word2vec is actually a software package includes 2 algorithms (CBOW, Skip-gram) 
