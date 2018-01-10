@@ -1,0 +1,6 @@
+- word embedding
+  - onehot encoding
+  - SVD
+  - word2vec
+  - fastText
+  - GloVe
