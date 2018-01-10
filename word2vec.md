@@ -1,12 +1,12 @@
 
 ## Represent words as vectors
 
-### Iteration Based Methods - word2vec
+## Iteration Based Methods - word2vec
 Iteration-based methods capture cooccurrence of words one at a time instead of capturing all cooccurence 
 counts directly like in SVD method. Word2vec is actually a software package includes 2 algorithms (CBOW, Skip-gram) 
 and 2 training methods (negative sampling and hierarchical softmax).  
 
-#### continuous bag-of-words (CBOW)
+### continuous bag-of-words (CBOW)
 Predicts a center word from the surroudning context in terms of word vectors. V is the input word matrix,
 U is the output word matrix. For each word we want to learn both the input and output vectors.  
 <br><img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/CBOW.png" width=30% /><br> 
@@ -21,7 +21,7 @@ U is the output word matrix. For each word we want to learn both the input and o
 the one hot vector of the true center word.  
 <br><img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/CBOW_obj.png" width=60% /><br> 
     
-#### Skip-gram (SG)  
+### Skip-gram (SG)  
 Predicts the context words from a center word. V is the input word matrix,
 U is the output word matrix. For each word we want to learn both the input and output vectors.  
 <br><img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/SG.png" width=30% /><br> 
@@ -33,7 +33,7 @@ U is the output word matrix. For each word we want to learn both the input and o
 the one hot vector of the true context words.  
 <br><img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/SG_obj.png" width=60% />
 
-#### Training methods
+### Training methods
 - **Negative Sampling**  
 For softmax function, the summation over the whole vocabulary(V) is computationally huge. 
 A simple idea is to approximate it by sampling the negative samples.  
