@@ -4,7 +4,7 @@ in the sorted english language and V is the size of the vocabulary.
 - represent each word as a completely independent entity
 - does not provide any notion of similarity between words
     
-  <br><img src="https://github.com/SauceCat/NLP-Playground/tree/master/word_embedding/images/one-hot.png" width=60%/><br> 
+  <br><img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/one-hot.png" width=60%/><br> 
 
 ## SVD based methods
 Generate an co-occurrence matrix, X. Apply SVD on X, get X = USV^T. 
@@ -19,8 +19,8 @@ Select the first k columns of U to get a k-dimensional word vectors.
   Shape of X: (V, V)  
 
 - Applying **SVD** to the cooccurrence matrix  
-  <br><img src="https://github.com/SauceCat/NLP-Playground/tree/master/word_embedding/images/SVD.png" width=60%/> 
-  <img src="https://github.com/SauceCat/NLP-Playground/tree/master/word_embedding/images/reduct_SVD.png" width=60%/><br>  
+  <br><img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/SVD.png" width=60%/> 
+  <img src="https://github.com/SauceCat/NLP-Playground/blob/master/word_embedding/images/reduct_SVD.png" width=60%/><br>  
   
 - **Conclusions**  
 SVD based methods do not scale well for big matrices (always sparse) and it is hard to incorporate new words or documents.
