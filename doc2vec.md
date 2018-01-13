@@ -6,7 +6,7 @@ In other words, when predicting the next word given a number of context words, t
 <br><center><img src='https://github.com/SauceCat/NLP-Playground/blob/master/doc2vec/images/word2vec.png' width=50%></center><br>
 
 The paragraph token can be thought of as another word. It acts as a memory that remembers what is missing from the current context – or the topic of the paragraph. For this reason, this model is named **Distributed Memory Model of Paragraph Vectors (PV-DM)**.  
-<br><center><img src='https://github.com/SauceCat/NLP-Playground/blob/master/doc2vec/images/PV_DM.png' width=50%></center><br>
+<br><center><img src='https://github.com/SauceCat/NLP-Playground/blob/master/doc2vec/images/PV_DM.png' width=50%></center><br><br>
 
 The contexts are fixed-length and sampled from a sliding window over the paragraph. The paragraph vector is shared across all contexts generated from the same paragraph but not across paragraphs. The word vector matrix W, how-ever, is shared across paragraphs.  
 
