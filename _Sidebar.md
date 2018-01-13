@@ -4,3 +4,4 @@
   - [fastText](https://github.com/SauceCat/NLP-Playground/wiki/fastText)
   - [GloVe](https://github.com/SauceCat/NLP-Playground/wiki/GloVe)
   - [evaluation](https://github.com/SauceCat/NLP-Playground/wiki/Evaluation-of-Word-Vectors)
+- [doc2vec](https://github.com/SauceCat/NLP-Playground/wiki/doc2vec)
